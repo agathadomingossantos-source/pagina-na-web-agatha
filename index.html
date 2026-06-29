@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🟢 NVIDIA Tech Explained</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(180deg, #0A0F1C, #121A2E);
+            color: #E2E8F0;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #76B900, #00CCFF);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 40px 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+        }
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 8px;
+        }
+        header p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+        }
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        article {
+            display: flex;
+            gap: 25px;
+            background: #1E2A4A;
+            padding: 28px;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+            border-left: 7px solid #76B900;
+            transition: transform 0.3s;
+        }
+        article:hover {
+            transform: translateY(-8px);
+        }
+        img {
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 16px;
+            border: 5px solid #00CCFF;
+            flex-shrink: 0;
+        }
+        .content {
+            flex: 1;
+        }
+        .artigo-autor {
+            font-weight: bold;
+            color: #76B900;
+            margin: 10px 0 12px;
+            font-size: 1.05rem;
+        }
+        .actions {
+            margin-top: 15px;
+        }
+        button {
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            margin-right: 20px;
+            transition: all 0.2s;
+        }
+        button:hover {
+            transform: scale(1.4);
+        }
+        .like { color: #FF3366; }
+        .idea { color: #00FFCC; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🟢 NVIDIA Explained</h1>
+        <p>Entenda a tecnologia por trás das placas de vídeo mais poderosas do mundo</p>
+    </header>
+    
+    <main>
+        <article>
+            <img src="a.png" alt="CUDA">
+            <div class="content">
+                <h2>🚀 O que é CUDA?</h2>
+                <p class="artigo-autor">Por: agatha</p>
+                <p>CUDA (Compute Unified Device Architecture) é a tecnologia que transforma sua GPU em um supercomputador paralelo. Permite milhares de cálculos simultâneos, essencial para Inteligência Artificial, edição de vídeo e simulações científicas.</p>
+                <div class="actions">
+                    <button class="like">❤️ <span>0</span></button>
+                    <button class="idea">💡 <span>0</span></button>
+                </div>
+            </div>
+        </article>
+
+        <article>
+            <img src="b.png" alt="Ray Tracing">
+            <div class="content">
+                <h2>🌟 Ray Tracing em Tempo Real</h2>
+                <p class="artigo-autor">Por: agatha</p>
+                <p>Revolução gráfica que simula o caminho da luz de forma realista. Reflexos, sombras e iluminação natural agora são possíveis graças aos RT Cores dedicados nas placas RTX.</p>
+                <div class="actions">
+                    <button class="like">❤️ <span>0</span></button>
+                    <button class="idea">💡 <span>0</span></button>
+                </div>
+            </div>
+        </article>
+
+        <article>
+            <img src="c.png" alt="DLSS">
+            <div class="content">
+                <h2>🤖 DLSS - Super Amostragem com IA</h2>
+                <p class="artigo-autor">Por: agatha</p>
+                <p>Deep Learning Super Sampling usa inteligência artificial para gerar imagens mais nítidas com menos esforço da GPU. Resultado: mais FPS e qualidade visual superior.</p>
+                <div class="actions">
+                    <button class="like">❤️ <span>0</span></button>
+                    <button class="idea">💡 <span>0</span></button>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <script>
+        const botoes = document.querySelectorAll("button");
+        botoes.forEach(function (botao) {
+            let curtiu = false;
+            botao.addEventListener("click", function () {
+                let texto = botao.querySelector("span");
+                if (curtiu === false) {
+                    texto.textContent = parseInt(texto.textContent) + 1;
+                    curtiu = true;
+                } else {
+                    texto.textContent = parseInt(texto.textContent) - 1;
+                    curtiu = false;
+                }
+            });
+        });
+    </script>
+</body>
+</html>
